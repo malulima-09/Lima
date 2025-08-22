@@ -1,0 +1,15 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}body{
+    background-color: antiquewhite;
+}
+.nome{
+    color:#cc528b;
+    background-color:#4c00ff;
+    padding: 10px;
+    font-size: 50px;
+    margin-block: 30px;
+    text-align: center;
+}
